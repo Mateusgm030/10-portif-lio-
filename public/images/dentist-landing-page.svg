@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5" />
+      <stop offset="100%" stop-color="#F2EDE4" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B88A44" />
+      <stop offset="100%" stop-color="#966C2D" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="url(#bgGrad)" />
+
+  <!-- Header Nav Mock -->
+  <rect x="60" y="40" width="50" height="50" rx="14" fill="#B88A44" />
+  <text x="85" y="72" font-family="'Cinzel', Georgia, serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">M</text>
+  <text x="125" y="60" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2C2621">Dr. Marcos Aurélio</text>
+  <text x="125" y="78" font-family="sans-serif" font-size="11" font-weight="600" fill="#B88A44" letter-spacing="1.5">ODONTOLOGIA PREMIUM</text>
+
+  <!-- Nav items right -->
+  <rect x="940" y="42" width="200" height="46" rx="23" fill="url(#goldGrad)" />
+  <text x="1040" y="71" font-family="sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Agendar Avaliação</text>
+
+  <!-- Left Content Column -->
+  <!-- Tag -->
+  <rect x="60" y="160" width="310" height="34" rx="17" fill="#F0E8D9" stroke="#E2D4B9" stroke-width="1" />
+  <circle cx="78" cy="177" r="4" fill="#B88A44" />
+  <text x="92" y="182" font-family="sans-serif" font-size="12" font-weight="bold" fill="#B88A44" letter-spacing="1">ODONTOLOGIA PREMIUM • ESTÉTICA &amp; SAÚDE</text>
+
+  <!-- Main Headline -->
+  <text x="60" y="260" font-family="'Cinzel', Georgia, serif" font-size="52" font-weight="bold" fill="#1C1814">O sorriso que você</text>
+  <text x="60" y="325" font-family="'Cinzel', Georgia, serif" font-size="52" font-weight="bold" fill="#1C1814">
+    sempre <tspan fill="#B88A44" font-style="italic">mereceu</tspan> —
+  </text>
+  <text x="60" y="390" font-family="'Cinzel', Georgia, serif" font-size="52" font-weight="bold" fill="#1C1814">finalmente ao seu</text>
+  <text x="60" y="455" font-family="'Cinzel', Georgia, serif" font-size="52" font-weight="bold" fill="#1C1814">alcance.</text>
+
+  <!-- Subtitle Text -->
+  <text x="60" y="515" font-family="sans-serif" font-size="16" fill="#595047">Transformamos mais do que dentes — transformamos autoestima,</text>
+  <text x="60" y="540" font-family="sans-serif" font-size="16" fill="#595047">confiança e a forma como você se apresenta ao mundo. Com tecnologia</text>
+  <text x="60" y="565" font-family="sans-serif" font-size="16" fill="#595047">3D de ponta e uma equipe especializada.</text>
+
+  <!-- CTA Buttons -->
+  <rect x="60" y="610" width="280" height="58" rx="29" fill="url(#goldGrad)" filter="url(#shadow)" />
+  <text x="200" y="645" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Agendar Avaliação Gratuita</text>
+
+  <rect x="360" y="610" width="230" height="58" rx="29" fill="#FFFFFF" stroke="#E2D4B9" stroke-width="1.5" />
+  <text x="475" y="645" font-family="sans-serif" font-size="15" font-weight="bold" fill="#423930" text-anchor="middle">Conhecer Tratamentos</text>
+
+  <!-- Right Image Card Box Mock -->
+  <g filter="url(#shadow)">
+    <!-- Main Card Frame -->
+    <rect x="680" y="160" width="460" height="580" rx="36" fill="#FFFFFF" stroke="#EFE6D6" stroke-width="2" />
+    <rect x="695" y="175" width="430" height="550" rx="28" fill="#E8DEC9" />
+
+    <!-- Doctor Vector Illustration Shape -->
+    <circle cx="910" cy="330" r="110" fill="#D9CCB4" />
+    <rect x="800" y="440" width="220" height="280" rx="40" fill="#FFFFFF" />
+
+    <!-- Floating Badge 1 (Top Left) -->
+    <g transform="translate(640, 230)" filter="url(#shadow)">
+      <rect x="0" y="0" width="200" height="60" rx="20" fill="#FFFFFF" />
+      <circle cx="30" cy="30" r="14" fill="#FFF8EB" />
+      <text x="30" y="35" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#B88A44">✨</text>
+      <text x="56" y="27" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1C1814">Avaliação Digital 3D</text>
+      <text x="56" y="44" font-family="sans-serif" font-size="10" fill="#786D5F">Planejamento do sorriso</text>
+    </g>
+
+    <!-- Floating Badge 2 (Bottom Right) -->
+    <g transform="translate(890, 600)" filter="url(#shadow)">
+      <rect x="0" y="0" width="210" height="64" rx="20" fill="#FFFFFF" />
+      <text x="105" y="28" font-family="sans-serif" font-size="14" fill="#B88A44" text-anchor="middle">★★★★★</text>
+      <text x="105" y="48" font-family="sans-serif" font-size="11" font-weight="bold" fill="#423930" text-anchor="middle">5.0 • 200+ avaliações Google</text>
+    </g>
+  </g>
+</svg>
